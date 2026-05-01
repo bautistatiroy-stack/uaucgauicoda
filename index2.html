@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background: #1a01f8;
+        }
+        /* HEADER */
+        
+        header {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+        /* NAV */
+        
+        nav {
+            background: #04e79b;
+            text-align: center;
+            padding: 10px;
+        }
+        
+        nav a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+        }
+        
+        nav a:hover {
+            color: #1da4b6;
+        }
+        /* SECTION */
+        
+        section {
+            padding: 60px;
+            text-align: center;
+            background: #d404e7;
+        }
+        
+        .about {
+            background: rgb(154, 100, 6);
+        }
+        
+        .skills {
+            background: #01eff7;
+        }
+        
+        .projects {
+            background: white;
+        }
+        
+        .contact {
+            background: #eaeaea;
+        }
+        /* CARDS */
+        
+        .project-card {
+            background: white;
+            width: 250px;
+            display: inline-block;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        /* SAME IMAGE SIZE */
+        
+        .project-card img {
+            width: 200px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 200px;
+        }
+        /* FORM */
+        
+        input,
+        textarea {
+            width: 60%;
+            padding: 10px;
+            margin: 10px;
+        }
+        
+        button {
+            background: #9f1db6;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+        }
+        /* WEATHER */
+        
+        .hidden {
+            display: none;
+        }
+        
+        .forecast-card {
+            display: inline-block;
+            background: rgb(251, 2, 189);
+            margin: 10px;
+            padding: 10px;
+        }
+        
+        body {
+            font-family: Arial;
+            background: linear-gradient(135deg, #00ff11, #764ba2, YELLOW);
+            color: #333;
+        }
+        
+        .profileme {
+            background: linear-gradient(135deg, #08232800, #764ba2);
+            color: #333;
+        }
+        
+        .container {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            width: 80%;
+            margin: auto;
+        }
+        
+        .search-section {
+            margin-bottom: 20px;
+        }
+        
+        input {
+            padding: 10px;
+            width: 60%;
+        }
+        
+        button {
+            padding: 10px;
+            margin-left: 5px;
+            cursor: pointer;
+        }
+        
+        .card {
+            background: #c7ea66;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        
+        .forecast {
+            display: flex;
+            gap: 10px;
+        }
+        
+        .forecast-card {
+            background: #02ebf7;
+            padding: 10px;
+            border-radius: 10px;
+        }
+        
+        .hidden {
+            display: none;
+        }
+        
+        .typing1 {
+            font-size: 18px;
+            white-space: nowrap;
+            text-align: center;
+            overflow: hidden;
+            border-right: rgb(5, 173, 245);
+            width: 0;
+            animation: typing 3s steps(18) infinite alternate, blink 0.7s infinite;
+        }
+        /* Type forward then reverse */
+        
+        @keyframes typing {
+            from {
+                width: 0;
+            }
+            to {
+                width: 18ch;
+            }
+        }
+        /* Cursor blink */
+        
+        @keyframes blink {
+            50% {
+                border-color: transparent;
+            }
+        }
+        
+        .typing2 {
+            font-size: 22px;
+            white-space: nowrap;
+            overflow: hidden;
+            border-right: 3px solid black;
+            width: 0;
+            animation: typing2 4s steps(40) infinite alternate, blink 0.7s infinite;
+        }
+        /* Forward + reverse typing */
+        
+        @keyframes typing2 {
+            from {
+                width: 0;
+            }
+            to {
+                width: 40ch;
+            }
+        }
+        /* Cursor blink */
+        
+        @keyframes blink {
+            50% {
+                border-color: transparent;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+
+
+    <header>
+        <h1>My Portfolio</h1>
+        <p>Web Developer | Student | Designer</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#weather">Weather</a>
+        <a href="#projects">Projects</a>
+        <a href="#profileme">Profile</a>
+        <a href="#contact">Contact</a>
+        <button><a href="index3.html">Next page</a></button>
+        <button><a href="password.html">log out</a></button>
+
+
+
+    </nav>
+
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <p class="typing2">Hello! My name is Christian A. Bautista.</p>
+    </section>
+
+    <section id="skills" class="skills">
+        <h2>My Skills</h2>
+        <div class="project-card">HTML</div>
+        <div class="project-card">CSS</div>
+        <div class="project-card">JavaScript</div>
+        <button><a href="index.html">back</a></button>
+    </section>
+
+    <!-- ✅ WEATHER SECTION -->
+    <section id="weather">
+        <h2>Weather Dashboard</h2>
+
+        <input type="text" id="cityInput" placeholder="Enter city (Manila, Bautista)">
+        <button id="searchBtn">Search</button>
+        <button id="clearBtn">Clear</button>
+        <button><a href="index.html">back</a></button>
+        <div id="loading" class="hidden">Loading...</div>
+        <div id="errorMessage"></div>
+
+        <div id="currentWeather"></div>
+        <div id="forecast"></div>
+        <div class="weather">
+
+
+
+
+            <pre id="apiLog"></pre>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2>Projects</h2>
+        <div class="project-card">Website Project</div>
+        <div class="project-card">Portfolio</div>
+    </section>
+
+    <section id="profileme">
+        <h2>Profile</h2>
+        <div class="project-card">
+            <img src="CHRISTIAN.jpg">
+            <p class="typing1">Christian A. Bautista</p>
+
+        </div>
+
+        <div class="project-card">
+            <img src="graduation.jpg">
+            <p class="typing1">Graduation picture</p>
+        </div>
+        <button>
+  <a href="index.html" style="color: rgb(7, 233, 237); text-decoration: none;">
+    Back
+  </a>
+</button>
+
+
+
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact</h2>
+        <input type="text" placeholder="Your Name"><br>
+        <input type="email" placeholder="Your Email"><br>
+        <textarea placeholder="Message"></textarea><br>
+        <button>Send</button>
+    </section>
+
+    <footer>
+        <p>© 2026 My Portfolio</p>
+    </footer>
+
+    <!-- ✅ FIXED JAVASCRIPT -->
+    <script>
+        // MOCK DATA (merged into ONE object)
+        const mockWeatherData = {
+            Manila: {
+                city: "Manila",
+                country: "PH",
+                temperature: 32,
+                feelsLike: 35,
+                humidity: 78,
+                condition: "Cloudy",
+                windSpeed: 10,
+                forecast: [{
+                    day: "Mon",
+                    temp: 32,
+                    condition: "Sunny"
+                }, {
+                    day: "Tue",
+                    temp: 31,
+                    condition: "Rainy"
+                }, {
+                    day: "Wed",
+                    temp: 30,
+                    condition: "Cloudy"
+                }]
+            },
+            Bautista: {
+                city: "Bautista",
+                country: "PH",
+                temperature: 31,
+                feelsLike: 35,
+                humidity: 78,
+                condition: "Rainy",
+                windSpeed: 10,
+                forecast: [{
+                    day: "Mon",
+                    temp: 32,
+                    condition: "Sunny"
+                }, {
+                    day: "Tue",
+                    temp: 31,
+                    condition: "Rainy"
+                }, {
+                    day: "Wed",
+                    temp: 30,
+                    condition: "Cloudy"
+                }]
+            }
+        };
+
+        // ELEMENTS
+        const cityInput = document.getElementById("cityInput");
+        const currentWeatherDiv = document.getElementById("currentWeather");
+        const forecastDiv = document.getElementById("forecast");
+        const errorDiv = document.getElementById("errorMessage");
+        const loadingDiv = document.getElementById("loading");
+        const apiLog = document.getElementById("apiLog");
+
+        // HELPERS
+        function showLoading(show) {
+            loadingDiv.classList.toggle("hidden", !show);
+        }
+
+        function showError(msg) {
+            errorDiv.textContent = msg;
+            errorDiv.classList.remove("hidden");
+        }
+
+        function clearError() {
+            errorDiv.textContent = "";
+            errorDiv.classList.add("hidden");
+        }
+
+        function log(msg) {
+            apiLog.textContent = msg + "\n" + apiLog.textContent;
+        }
+
+        // FETCH DATA
+        async function fetchWeather(city) {
+            log("Fetching weather for " + city);
+
+            return new Promise((resolve, reject) => {
+                setTimeout(() => {
+                    if (mockWeatherData[city]) {
+                        resolve(mockWeatherData[city]);
+                    } else {
+                        reject("City not found");
+                    }
+                }, 1000);
+            });
+        }
+
+        // DISPLAY CURRENT
+        function displayWeather(data) {
+            currentWeatherDiv.innerHTML = `
+    <h3>${data.city}, ${data.country}</h3>
+    <h1>${data.temperature}°C</h1>
+    <p>${data.condition}</p>
+    <p>Humidity: ${data.humidity}%</p>
+  `;
+        }
+
+        // DISPLAY FORECAST
+        function displayForecast(data) {
+            let html = "";
+            data.forecast.forEach(day => {
+                html += `
+      <div class="forecast-card">
+        <p>${day.day}</p>
+        <p>${day.temp}°C</p>
+        <p>${day.condition}</p>
+      </div>
+    `;
+            });
+            forecastDiv.innerHTML = html;
+        }
+
+        // SEARCH
+        async function searchWeather() {
+            let city = cityInput.value.trim();
+
+            if (!city) {
+                showError("Enter city");
+                return;
+            }
+
+            clearError();
+
+            // Normalize input (Manila, bautista → Manila, Bautista)
+            city = city.charAt(0).toUpperCase() + city.slice(1).toLowerCase();
+
+            showLoading(true);
+
+            try {
+                const data = await fetchWeather(city);
+                displayWeather(data);
+                displayForecast(data);
+            } catch (err) {
+                showError(err);
+            }
+
+            showLoading(false);
+        }
+
+        // EVENTS
+        document.getElementById("searchBtn").onclick = searchWeather;
+
+        document.getElementById("clearBtn").onclick = () => {
+            currentWeatherDiv.innerHTML = "<p>Enter a city to begin</p>";
+            forecastDiv.innerHTML = "";
+            clearError();
+        };
+        //weather pic
+        function displayWeather(data) {
+            let icon = "";
+
+            if (data.condition === "Cloudy") {
+                icon = "https://cdn-icons-png.flaticon.com/512/414/414825.png";
+            } else if (data.condition === "Sunny") {
+                icon = "https://cdn-icons-png.flaticon.com/512/869/869869.png";
+            } else if (data.condition === "Rainy") {
+                icon = "https://cdn-icons-png.flaticon.com/512/414/414974.png";
+            }
+
+            currentWeatherDiv.innerHTML = `
+        <h3>${data.city}, ${data.country}</h3>
+        <img src="${icon}" width="50">
+        <h1>${data.temperature}°C</h1>
+        <p>${data.condition}</p>
+
+        <p>Humidity: ${data.humidity}%</p>
+    `;
+        }
+    </script>
+
+</body>
+
+</html>
